@@ -18,7 +18,7 @@
 * [Database structure](https://github.com/Chelsey-bommer/Matching-wiki/wiki/database)
 
 ## Client-side
-* [Progressive Enhancement](https://github.com/Chelsey-bommer/Matching-wiki/wiki/enhancement)
+* [Progressive Enhancement](https://github.com/Chelsey-bommer/Matching-wiki/wiki/Progressive-enhancement)
 * [API's research](https://github.com/Chelsey-bommer/Matching-wiki/wiki/api)
 * [Client-side Component](https://github.com/Chelsey-bommer/Matching-wiki/wiki/component)
 
