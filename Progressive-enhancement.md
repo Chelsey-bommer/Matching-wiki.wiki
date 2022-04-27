@@ -1,5 +1,3 @@
-# Progressive enhancement
-
 ## Wat is progressive enhancement?
 
 Progressive enhancement is een strategie in het ontwerpen van je website, waarbij je ervoor zorgt dat iedereen de basisfuncties van de componenten kan gebruiken en/of lezen, en wanneer mogelijk je de extra functies erbij krijgt. Hierdoor zorg je ervoor dat de gebruikers die bv. een oudere browser gebruiken nog steeds het basiselement kunnen gebruiken, en de gebruikers die wel up-to-date zijn alle extra trucjes kunnen gebruiken. De lagen hiervan zijn: eerst HTML, dan CSS en dan Javascript. 
