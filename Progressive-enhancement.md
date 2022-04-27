@@ -30,4 +30,4 @@ Zonder CSS is de werking nog het zelfde, maar ziet het er dus minder mooi uit.
 ### Google agenda
 Bij Google agenda heb je wanneer je een nieuwe afspraak wilt maken, altijd dat je een tijd kan neerzetten. Wanneer je de tijd klikt komt er een vaste lijst met tijden die je kan aanklikken. Je kunt deze ook nog zelf handmatig intypen. Zo wil ik dat mijn component ook gaat werken. 
 
-![Picture of google agenda](file:///C:/Users/Chels/OneDrive/Pictures/Screenshots/googleagenda.png)
+![Google calendar picture](https://karenapp.io/books/gc/images/guide/question_15_image1.jpg)
