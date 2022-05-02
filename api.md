@@ -16,3 +16,8 @@ Mijn app gaat om het zoeken van huizen/kamers. Hiervoor zou het handig zijn om e
 ## API's vergelijken 
 
 ## Conclusie
+
+
+## Sources
+
+https://www.ibm.com/cloud/learn/api 
