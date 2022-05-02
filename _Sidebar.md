@@ -7,7 +7,7 @@
 * [Interface](https://github.com/Chelsey-bommer/Matching-wiki/interface)
 
 ## Configuration
-* [Version Control](https://github.com/Chelsey-bommer/Matching-wiki/wiki/git)
+* [Version Control](https://github.com/Chelsey-bommer/Matching-wiki/wiki/git-strategy)
 * [Local Dev Environment](https://github.com/Chelsey-bommer/Matching-wiki/wiki/local)
 * [Linters and Standards](https://github.com/Chelsey-bommer/Matching-wiki/wiki/linters)
 * [Deployment](https://github.com/Chelsey-bommer/Matching-wiki/wiki/deployment)
