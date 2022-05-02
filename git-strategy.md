@@ -46,6 +46,7 @@ Dan heb je nog wat kleinere branches voor:
 Een nadeel dat hier wel bij staat is dat je git history moeilijk wordt om te lezen, dus dit lijkt me daarom geen goede optie voor mij.
 
 <br>
+
 **Github flow**
 
 De github flow is een simpele manier om te werken op github. Alles verbindt op de main, en wanneer je aan iets nieuws wilt werken maak je hier een nieuwe branch voor. Deze geef je een beschrijvende naam. Pull en commit met deze branch. Gebruik pull requests. 
@@ -55,6 +56,22 @@ Deze is vrij simpel en handig in gebruik.
 <br>
 
 **GitLab Flow**
+
+De GitLab Flow werkt met de volgende 11 regels:
+
+1. Use feature branches, no direct commits on master
+1. Test all commits, not only ones on master
+1. Run all the tests on all commits (if your tests run longer than 5 minutes have them run in parallel).
+1. Perform code reviews before merges into master, not afterwards.
+1. Deployments are automatic, based on branches or tags.
+1. Tags are set by the user, not by CI.
+1. Releases are based on tags.
+1. Pushed commits are never rebased.
+1. Everyone starts from master, and targets master.
+1. Fix bugs in master first and release branches second.
+1. Commit messages reflect intent.
+
+Deze is vrij ingewikkeld om mee te werken, dus deze lijkt me daarom niet geschikt voor mij. 
 
 
 <br>
