@@ -11,6 +11,8 @@ Voorbeelden van bekende API's:
 
 ## Wat voor API wil ik gaan gebruiken
 
+Mijn app gaat om het zoeken van huizen/kamers. Hiervoor zou het handig zijn om een API te kunnen vinden die huizen/kamers die te koop staan kan ophalen om te gebruiken in mijn app. De bedoeling is dan dat je door deze opgehaalde lijst aan woningen kan filteren, door de ingegeven voorkeuren.
+
 ## API's vergelijken 
 
 ## Conclusie
