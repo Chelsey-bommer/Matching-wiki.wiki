@@ -1,8 +1,7 @@
-# Git strategy
 
 Hier komt mijn git strategie. 
 * Hoe zien mijn commit messages eruit?
-* Branching strategie
+* Welke Branching strategie ga ik gebruiken?
 
 <br>
 
