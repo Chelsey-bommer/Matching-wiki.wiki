@@ -25,6 +25,6 @@ Mijn git messages worden duidelijk en overzichtelijk door kortheid, type commits
 
 
 ## Sources
-https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/
-https://initialcommit.com/blog/git-commit-messages-best-practices#general-commit-message-guidelines
-https://www.gitkraken.com/learn/git/best-practices/git-branch-strategy 
+[https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/](https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/)
+[https://initialcommit.com/blog/git-commit-messages-best-practices#general-commit-message-guidelines](https://initialcommit.com/blog/git-commit-messages-best-practices#general-commit-message-guidelines)
+[https://www.gitkraken.com/learn/git/best-practices/git-branch-strategy ](https://www.gitkraken.com/learn/git/best-practices/git-branch-strategy )
