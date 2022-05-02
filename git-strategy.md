@@ -73,6 +73,11 @@ De GitLab Flow werkt met de volgende 11 regels:
 
 Deze is vrij ingewikkeld om mee te werken, dus deze lijkt me daarom niet geschikt voor mij. 
 
+<br>
+
+### Conclusie
+
+De beste optie is de Github Flow. Deze is simpel en overzichtelijk, en ook niet te moeilijk om alles te onthouden. 
 
 <br>
 
