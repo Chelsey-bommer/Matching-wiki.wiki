@@ -4,7 +4,11 @@ Hier komt mijn git strategie.
 * Hoe zien mijn commit messages eruit?
 * Branching strategie
 
+
+
 ## Commit messages
+
+Het is belangrijk om goede commit messages te hebben, zodat je later elke commit makkelijk kan terug vinden. 
 
 Wat vind ik zelf belangrijk voor mijn messages:
 * Kort 
@@ -19,9 +23,30 @@ Tips van FreeCodeCamp & InitialCommit die ik zelf ook handig vind:
 
 ### Conclusie
 
-Mijn git messages worden duidelijk en overzichtelijk door kortheid, type commits, waarom en de imperative mood. 
+Mijn git messages worden duidelijk en overzichtelijk door : kortheid, type commits, waarom en de imperative mood. 
+
+
 
 ## Branching strategie
+
+### Bekende branching strategieën:
+
+**Gitflow strategie**
+De gitflow is de populairste workflow van alle. Hier heb je 2 main branches:
+
+* De master (main) -> Hier komt alles uiteindelijk in te staan. 
+* Develop -> Hier in doe je alle updates in voordat ze uiteindelijk naar de main gaan.
+
+Dan heb je nog wat kleinere branches voor:
+* Nieuwe features
+* Hotfix -> Een snelle fix tussendoor
+* Release -> deze verzamelt alles voor een nieuwe release naar de main
+
+Een nadeel dat hier wel bij staat is dat je git history moeilijk wordt om te lezen, dus dit lijkt me daarom geen goede optie voor mij.
+
+
+**Github flow**
+
 
 
 ## Sources
