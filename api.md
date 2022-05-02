@@ -15,6 +15,16 @@ Mijn app gaat om het zoeken van huizen/kamers. Hiervoor zou het handig zijn om e
 
 ## API's vergelijken 
 
+### Brainbay API
+
+https://brainbay.nl/producten/brainbay-api/
+
+### Housinganywhere API
+
+https://developers.housinganywhere.com/#section/Getting-Started-guide 
+
+### Zillow API
+
 ## Conclusie
 
 
