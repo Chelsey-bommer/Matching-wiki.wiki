@@ -32,6 +32,7 @@ Mijn git messages worden duidelijk en overzichtelijk door : kortheid, type commi
 ### Bekende branching strategieën:
 
 **Gitflow strategie**
+
 De gitflow is de populairste workflow van alle. Hier heb je 2 main branches:
 
 * De master (main) -> Hier komt alles uiteindelijk in te staan. 
@@ -44,8 +45,16 @@ Dan heb je nog wat kleinere branches voor:
 
 Een nadeel dat hier wel bij staat is dat je git history moeilijk wordt om te lezen, dus dit lijkt me daarom geen goede optie voor mij.
 
-
+<br>
 **Github flow**
+
+De github flow is een simpele manier om te werken op github. Alles verbindt op de main, en wanneer je aan iets nieuws wilt werken maak je hier een nieuwe branch voor. Deze geef je een beschrijvende naam. Pull en commit met deze branch. Gebruik pull requests. 
+
+Deze is vrij simpel en handig in gebruik. 
+
+<br>
+
+**GitLab Flow**
 
 
 <br>
