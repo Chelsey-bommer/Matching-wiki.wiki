@@ -25,7 +25,7 @@ Tips van FreeCodeCamp & InitialCommit die ik zelf ook handig vind:
 
 Mijn git messages worden duidelijk en overzichtelijk door : kortheid, type commits, waarom en de imperative mood. 
 
-
+<br>
 
 ## Branching strategie
 
@@ -48,6 +48,7 @@ Een nadeel dat hier wel bij staat is dat je git history moeilijk wordt om te lez
 **Github flow**
 
 
+<br>
 
 ## Sources
 [https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/](https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/)
